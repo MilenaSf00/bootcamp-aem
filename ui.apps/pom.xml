@@ -54,12 +54,13 @@
                     <group>com.adobe.aem.guides.wknd</group>
                     <name>wknd.ui.apps</name>
                     <packageType>application</packageType>
-                    <repositoryStructurePackages>
-                        <repositoryStructurePackage>
-                            <groupId>com.adobe.aem.guides.wknd</groupId>
-                            <artifactId>wknd.ui.apps.structure</artifactId>
-                        </repositoryStructurePackage>
-                    </repositoryStructurePackages>
+                    <validatorsSettings>
+                        <jackrabbit-filter>
+                            <options>
+                                <validRoots>/apps,/apps/wknd,/apps/sling,/apps/sling/servlet,/apps/msm</validRoots>
+                            </options>
+                        </jackrabbit-filter>
+                    </validatorsSettings>
                     <dependencies>
                     </dependencies>
                 </configuration>
@@ -67,7 +68,6 @@
             <plugin>
                 <groupId>com.day.jcr.vault</groupId>
                 <artifactId>content-package-maven-plugin</artifactId>
-                <extensions>true</extensions>
                 <configuration>
                     <verbose>true</verbose>
                     <failOnError>true</failOnError>
@@ -112,20 +112,6 @@
             <version>${project.version}</version>
         </dependency>
 
-        <dependency>
-            <groupId>com.adobe.aem.guides.wknd</groupId>
-            <artifactId>wknd.ui.frontend</artifactId>
-            <version>${project.version}</version>
-            <type>zip</type>
-        </dependency>
-
-
-        <dependency>
-            <groupId>com.adobe.aem.guides.wknd</groupId>
-            <artifactId>wknd.ui.apps.structure</artifactId>
-            <version>${project.version}</version>
-            <type>zip</type>
-        </dependency>
 
         <dependency>
             <groupId>com.adobe.aem</groupId>

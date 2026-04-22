@@ -1,0 +1,122 @@
+/* ui.frontend.general/src/main/webpack/components/_productshowcase.scss */
+
+.cmp-product-showcase {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 2rem 0;
+    padding: 1rem;
+  
+    // Título da Seção
+    &__title {
+      font-size: 1.8rem;
+      font-weight: bold;
+      margin-bottom: 1.5rem;
+      color: #333;
+      text-align: center;
+    }
+  
+    // Grid responsiva para os produtos
+    &__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+  
+    // Card padrão do produto
+    &__card {
+      background-color: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 0.3s ease, transform 0.3s ease;
+  
+      &:hover {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        transform: translateY(-2px);
+      }
+  
+      // Modificador para produtos em destaque
+      &--highlight {
+        border: 2px solid #00548f;
+        background-color: #f4f9fc;
+      }
+    }
+  
+    // Cabeçalho do Card (SKU e Badge)
+    &__card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+  
+    &__sku {
+      font-size: 0.85rem;
+      color: #666;
+      text-transform: uppercase;
+    }
+  
+    &__badge {
+      background-color: #00548f;
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: bold;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+  
+    // Nome e Descrição
+    &__name {
+      font-size: 1.25rem;
+      margin: 0 0 0.5rem 0;
+      color: #222;
+    }
+  
+    &__description {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.4;
+      flex-grow: 1; /* Empurra o footer para a base do card */
+      margin-bottom: 1.5rem;
+    }
+  
+    // Rodapé do Card (Preço e Tech Stack)
+    &__footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #eee;
+      padding-top: 1rem;
+    }
+  
+    &__price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #b12704; /* Cor clássica de preço */
+    }
+  
+    &__tech {
+      font-size: 0.8rem;
+      background-color: #e0e0e0;
+      color: #333;
+      padding: 0.3rem 0.6rem;
+      border-radius: 12px;
+    }
+  
+    // Estado vazio (sem produtos ou API falhando)
+    &--empty {
+      text-align: center;
+      padding: 3rem;
+      background-color: #fafafa;
+      border: 2px dashed #ccc;
+      border-radius: 8px;
+      color: #666;
+  
+      p {
+        margin: 0;
+        font-size: 1.1rem;
+      }
+    }
+  }

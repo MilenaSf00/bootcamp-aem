@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <!--
  |  Copyright 2019 Adobe Systems Incorporated
  |
@@ -83,7 +84,6 @@
             <plugin>
                 <groupId>com.day.jcr.vault</groupId>
                 <artifactId>content-package-maven-plugin</artifactId>
-                <extensions>true</extensions>
                 <configuration>
                     <verbose>true</verbose>
                     <failOnError>true</failOnError>
@@ -171,7 +171,7 @@
                     </plugin>
                 </plugins>
             </build>
-    </profile>
+        </profile>
     </profiles>
 
     <!-- ====================================================================== -->
@@ -196,6 +196,10 @@
             <version>${project.version}</version>
             <type>zip</type>
         </dependency>
-
+        <dependency>
+            <groupId>com.adobe.aem.guides.wknd</groupId>
+            <artifactId>wknd.core</artifactId>
+            <version>${project.version}</version>
+        </dependency>
     </dependencies>
 </project>
